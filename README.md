@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm H'sain Mohamed Amine</h1>
-<h3 align="center">🚀 Software & Data Engineer | AI & Development Enthusiast</h3>
+<h3 align="center"> Software & Data Engineer | AI & Development Enthusiast</h3>
 
 <p align="center">
   Working Across Data & Software Frontiers
@@ -11,17 +11,17 @@
 
 ---
 
-### 🧐 About Me
+###  About Me
 
-- 🔭 I’m currently working on **Data Analysis and Fullstack Development projects.**
-- 🌱 I’m currently learning **Advanced Deep Learning and Cloud Architecture.**
-- 🏆 I’m active in **Competitive Programming** on Codeforces.
-- 👯 I’m looking to collaborate on **Open Source projects.**
-- 📫 How to reach me: **aminehsain313@gmail.com**
+-  I’m currently working on **Data Analysis and Fullstack Development projects.**
+-  I’m currently learning **Advanced Deep Learning and Cloud Architecture.**
+-  I’m active in **Competitive Programming** on Codeforces.
+-  I’m looking to collaborate on **Open Source projects.**
+-  How to reach me: **aminehsain313@gmail.com**
 
 ---
 
-### 🛠️ Languages and Tools
+###  Languages and Tools
 
 I have organized my technical stack by category:
 
@@ -35,7 +35,7 @@ I have organized my technical stack by category:
 
 ---
 
-### 🏆 Competitive Programming
+###  Competitive Programming
 
 <p align="left">
   <a href="https://codeforces.com/profile/johan003" target="_blank">
@@ -45,7 +45,7 @@ I have organized my technical stack by category:
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
   <a href="https://github.com/AHS0003">
@@ -56,7 +56,7 @@ I have organized my technical stack by category:
 
 ---
 
-### 🤝 Let's Connect
+###  Let's Connect
 
 <p align="left">
 <a href="https://www.linkedin.com/in/amine-hsain-22543634a/" target="blank"><img align="center" src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="linkedin" height="30"/></a>
