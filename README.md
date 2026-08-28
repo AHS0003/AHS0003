@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm H'sain Mohamed Amine</h1>
-<h3 align="center">Software & Data Engineer | AI & Development Enthusiast</h3>
+<h3 align="center">Software & Data Engineer | AI & open source project Enthusiast</h3>
 
 <p align="center">
   Working Across Data & Software Frontiers
