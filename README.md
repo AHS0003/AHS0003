@@ -2,6 +2,7 @@
 <h3 align="center">Software & Data Engineer | AI & open source project Enthusiast</h3>
 
 <p align="center">
+  
   Working Across Data & Software Frontiers
 </p>
 
@@ -11,17 +12,17 @@
 
 ---
 
-### 👨‍💻 About Me
+###  About Me
 
-- 🔭 I’m currently working on **Data Analysis and Fullstack Development projects.**
-- 🌱 I’m currently learning **Advanced Deep Learning and Cloud Architecture.**
-- 🏆 I’m active in **Competitive Programming** on Codeforces.
-- 👯 I’m looking to collaborate on **Open Source projects.**
-- 📫 How to reach me: **aminehsain313@gmail.com**
+-  I’m currently working on **Data Analysis and Fullstack Development projects.**
+-  I’m currently learning **Advanced Deep Learning and Cloud Architecture.**
+-  I’m active in **Competitive Programming** on Codeforces.
+-  I’m looking to collaborate on **Open Source projects.**
+-  How to reach me: **aminehsain313@gmail.com**
 
 ---
 
-### 🛠️ Languages and Tools
+###  Languages and Tools
 
 | Category | Technologies |
 | :--- | :--- |
@@ -33,7 +34,7 @@
 
 ---
 
-### 🚀 Competitive Programming
+###  Competitive Programming
 
 <p align="left">
   <a href="https://codeforces.com/profile/johan003" target="_blank">
@@ -43,7 +44,7 @@
 
 ---
 
-### 📊 GitHub Stats
+###  GitHub Stats
 
 <div align="center">
   <a href="https://github.com/AHS0003">
@@ -54,7 +55,7 @@
 
 ---
 
-### 🤝 Let's Connect
+###  Let's Connect
 
 <div align="center">
   <a href="https://www.linkedin.com/in/amine-hsain-22543634a/" target="_blank">
