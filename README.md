@@ -1,70 +1,96 @@
-<h1 align="center">Hi 👋, I'm H'sain Mohamed Amine</h1>
-<h3 align="center">Software & Data Engineer | AI & open source project Enthusiast</h3>
+
+<h1 align="center">Mohamed Amine H'sain</h1>
 
 <p align="center">
-  
-  Working Across Data & Software Frontiers
+  <strong>Software Engineering · Cloud Infrastructure · Open Source</strong>
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=AHS0003&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile views" />
+  Building reliable, scalable and automated systems.
 </p>
 
----
-
-###  About Me
-
--  I’m currently working on **Data Analysis and Fullstack Development projects.**
--  I’m currently learning **Advanced Deep Learning and Cloud Architecture.**
--  I’m active in **Competitive Programming** on Codeforces.
--  I’m looking to collaborate on **Open Source projects.**
--  How to reach me: **aminehsain313@gmail.com**
-
----
-
-###  Languages and Tools
-
-| Category | Technologies |
-| :--- | :--- |
-| **Data Science & AI** | ![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white) ![Pandas](https://img.shields.io/badge/-Pandas-150458?style=flat&logo=pandas&logoColor=white) ![TensorFlow](https://img.shields.io/badge/-TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white) ![Scikit-learn](https://img.shields.io/badge/-Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white) |
-| **Backend & Core** | ![Django](https://img.shields.io/badge/-Django-092E20?style=flat&logo=django&logoColor=white) ![C++](https://img.shields.io/badge/-C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Bash](https://img.shields.io/badge/-Bash-4EAA25?style=flat&logo=gnu-bash&logoColor=white) |
-| **Databases** | ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat&logo=mongodb&logoColor=white) |
-| **Frontend** | ![React](https://img.shields.io/badge/-React-61DAFB?style=flat&logo=react&logoColor=white) ![JS](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=white) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat&logo=css3&logoColor=white) |
-| **DevOps & Big Data** | ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat&logo=docker&logoColor=white) ![Linux](https://img.shields.io/badge/-Linux-FCC624?style=flat&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white) ![Hadoop](https://img.shields.io/badge/-Hadoop-66CCFF?style=flat&logo=apache-hadoop&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat&logo=apache-kafka&logoColor=white) |
-
----
-
-###  Competitive Programming
-
-<p align="left">
-  <a href="https://codeforces.com/profile/johan003" target="_blank">
-    <img src="https://img.shields.io/badge/Codeforces-johan003-1f8acb?style=for-the-badge&logo=Codeforces&logoColor=white" alt="Codeforces Profile" />
-  </a>
-</p>
-
----
-
-###  GitHub Stats
-
-<div align="center">
-  <a href="https://github.com/AHS0003">
-    <img height="180" src="https://github-readme-stats.vercel.app/api?username=AHS0003&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true" alt="GitHub Stats" />
-    <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AHS0003&layout=compact&theme=tokyonight" alt="Top Languages" />
-  </a>
-</div>
-
----
-
-###  Let's Connect
-
-<div align="center">
-  <a href="https://www.linkedin.com/in/amine-hsain-22543634a/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=Linkedin&logoColor=white" alt="linkedin" />
-  </a>
-  <a href="https://codeforces.com/profile/Fuzer003" target="_blank">
-    <img src="https://img.shields.io/badge/-Codeforces-1f8acb?style=for-the-badge&logo=Codeforces&logoColor=white" alt="codeforces" />
+<p align="center">
+  <a href="https://www.linkedin.com/in/amine-hsain-22543634a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:aminehsain313@gmail.com">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="email" />
+    <img src="https://img.shields.io/badge/Email-161B22?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
   </a>
-</div>
+  <img src="https://img.shields.io/badge/Open_to-2027_Internships-238636?style=flat-square" alt="Open to internships"/>
+</p>
+
+---
+
+### About
+
+Engineering student interested in software engineering, 
+cloud-native infrastructure, distributed systems and reliability.
+
+I enjoy solving engineering problems, building automation 
+tools, and contributing to open-source software.
+
+- **Engineering interests:** Software Engineering, Cloud, SRE, Platform Engineering
+- **Technical interests:** Distributed Systems, Observability, Infrastructure as Code
+- **Currently:** Building cloud-native projects and contributing to open source
+
+---
+
+### Open Source Contributions
+
+Selected contributions to open-source engineering projects.
+
+| Project | Contribution | Pull Request |
+| :--- | :--- | :---: |
+| **Kubescape** | Hardened AWS ECR and Azure registry authentication helpers and added unit tests | [#172](https://github.com/kubescape/k8s-interface/pull/172) |
+| **Kubescape** | Improved container registry error classification | [#906](https://github.com/kubescape/kubevuln/pull/906) |
+| **Kubescape** | Added unit tests for scan error handling | [#668](https://github.com/kubescape/kubevuln/pull/668) |
+| **Sentry** | Fixed incorrect Python SDK deprecation warnings | [#8268](https://github.com/getsentry/sentry-python/pull/8268) |
+| **Zowe** | Added unit tests for Java SDK URL construction | [#483](https://github.com/zowe/zowe-client-java-sdk/pull/483) |
+
+All contributions listed above have been merged.
+
+[View all open-source contributions →](https://github.com/pulls?q=is%3Apr+author%3AAHS0003+is%3Apublic)
+
+---
+
+### Selected Projects
+
+#### [Cloud Infrastructure Automation](https://github.com/AHS0003/S-aws-infra)
+
+Automated AWS infrastructure provisioning using Infrastructure as Code 
+and CI/CD pipelines.
+
+`AWS` `Terraform` `GitHub Actions` `Linux`
+
+#### [Kubernetes Security & Observability](https://github.com/AHS0003/python-security-scanner)
+
+Python static application security testing tool deployed on Kubernetes, 
+with REST API, Prometheus metrics and monitoring infrastructure.
+
+`Python` `Flask` `Kubernetes` `Prometheus` `Grafana` `Helm`
+
+#### [Infrastructure & CI/CD Automation](https://github.com/AHS0003/ansible-jenkins-devops)
+
+Automated Linux server provisioning, continuous integration 
+and code quality analysis.
+
+`Ansible` `Jenkins` `Docker` `SonarQube`
+
+---
+
+### Technical Stack
+
+| Domain | Technologies |
+| :--- | :--- |
+| **Programming** | Python · Go · Java · C++ · Bash |
+| **Cloud & Infrastructure** | AWS · Terraform · Ansible · Linux |
+| **Containers & Orchestration** | Docker · Kubernetes · Helm |
+| **CI/CD** | GitHub Actions · Jenkins · Git |
+| **Observability** | Prometheus · Grafana · Alertmanager |
+| **Backend & Databases** | Flask · Django · PostgreSQL · MySQL |
+
+---
+
+<p align="center">
+  <sub>Software Engineering · Infrastructure · Reliability · Open Source</sub>
+</p>
