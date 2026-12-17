@@ -8,7 +8,7 @@
 
 
 <p align="center">
-  Building reliable, scalable and automated systems.
+  Building reliable and scalable systems.
 </p>
 
 <p align="center">
