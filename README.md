@@ -1,7 +1,7 @@
 
 <h1 align="center"> Mohamed Amine H'sain </h1>
 <p align="center">
-  <strong>Software Engineering · Cloud Infrastructure · Open Source Contributor</strong>
+  <strong>Software Engineering . Infrastructure · Open Source Contributor</strong>
 </p>
 
 
